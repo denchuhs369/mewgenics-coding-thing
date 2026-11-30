@@ -96,16 +96,23 @@ def drawbread():
   y = t.ycor()
   x1 = (x + -50)
   y1 = y
-  t.goto(x + -35, y + 20)
-  ta = 3
-  for i in range (5):
-  	for i in range (ta):
-      	t.penup()
-      	t.forward(4)
-      	t.pendown()
-      	t.forward(1)
   t.penup()
-  t.goto(x + -50, y)
+  t.goto(x + -35, y + 20)
+  t.pendown()
+  ta = 3
+  for i in range (2):
+		for i in range (ta):
+				t.penup()
+				t.forward(4)
+				t.pendown()
+				t.forward(1)
+		x = t.xcor()
+		y = t.ycor()
+		t.penup()
+		t.goto(x + -(ta * 9), y + -10)
+		ta = 8
+  t.penup()
+  t.goto(x1, y1)
   t.pendown()
   for i in range (5):
     for i in range (9):
