@@ -1,0 +1,8 @@
+import turtle
+t = turtle.Turtle()
+t.speed(0)
+def draw_duo():
+  for i in range(12):
+  	t.forward(25)
+  	t.right(30)
+draw_duo()
